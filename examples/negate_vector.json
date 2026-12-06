@@ -1,0 +1,135 @@
+{
+  "instructions": [
+    {
+      "op": "load_const",
+      "value": 1024,
+      "destination": 0
+    },
+    {
+      "op": "load_const",
+      "value": 3,
+      "destination": 1
+    },
+    {
+      "op": "store",
+      "source": 1,
+      "offset": 0,
+      "base": 0
+    },
+    {
+      "op": "load_const",
+      "value": 6,
+      "destination": 1
+    },
+    {
+      "op": "store",
+      "source": 1,
+      "offset": 8,
+      "base": 0
+    },
+    {
+      "op": "load_const",
+      "value": 9,
+      "destination": 1
+    },
+    {
+      "op": "store",
+      "source": 1,
+      "offset": 16,
+      "base": 0
+    },
+    {
+      "op": "load_const",
+      "value": 12,
+      "destination": 1
+    },
+    {
+      "op": "store",
+      "source": 1,
+      "offset": 24,
+      "base": 0
+    },
+    {
+      "op": "load_const",
+      "value": 15,
+      "destination": 1
+    },
+    {
+      "op": "store",
+      "source": 1,
+      "offset": 32,
+      "base": 0
+    },
+    {
+      "op": "load_const",
+      "value": 18,
+      "destination": 1
+    },
+    {
+      "op": "store",
+      "source": 1,
+      "offset": 40,
+      "base": 0
+    },
+    {
+      "op": "load_const",
+      "value": 1024,
+      "destination": 0
+    },
+    {
+      "op": "neg",
+      "source_base": 0,
+      "destination_base": 0
+    },
+    {
+      "op": "load_const",
+      "value": 1032,
+      "destination": 0
+    },
+    {
+      "op": "neg",
+      "source_base": 0,
+      "destination_base": 0
+    },
+    {
+      "op": "load_const",
+      "value": 1040,
+      "destination": 0
+    },
+    {
+      "op": "neg",
+      "source_base": 0,
+      "destination_base": 0
+    },
+    {
+      "op": "load_const",
+      "value": 1048,
+      "destination": 0
+    },
+    {
+      "op": "neg",
+      "source_base": 0,
+      "destination_base": 0
+    },
+    {
+      "op": "load_const",
+      "value": 1056,
+      "destination": 0
+    },
+    {
+      "op": "neg",
+      "source_base": 0,
+      "destination_base": 0
+    },
+    {
+      "op": "load_const",
+      "value": 1064,
+      "destination": 0
+    },
+    {
+      "op": "neg",
+      "source_base": 0,
+      "destination_base": 0
+    }
+  ]
+}

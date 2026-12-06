@@ -1,0 +1,114 @@
+{
+  "instructions": [
+    {
+      "op": "load_const",
+      "value": 3072,
+      "destination": 0
+    },
+    {
+      "op": "load_const",
+      "value": 2,
+      "destination": 1
+    },
+    {
+      "op": "store",
+      "source": 1,
+      "offset": 0,
+      "base": 0
+    },
+    {
+      "op": "load_const",
+      "value": 10,
+      "destination": 1
+    },
+    {
+      "op": "store",
+      "source": 1,
+      "offset": 8,
+      "base": 0
+    },
+    {
+      "op": "load_const",
+      "value": 100,
+      "destination": 1
+    },
+    {
+      "op": "store",
+      "source": 1,
+      "offset": 16,
+      "base": 0
+    },
+    {
+      "op": "load_const",
+      "value": 1000,
+      "destination": 1
+    },
+    {
+      "op": "store",
+      "source": 1,
+      "offset": 24,
+      "base": 0
+    },
+    {
+      "op": "load_const",
+      "value": 65535,
+      "destination": 1
+    },
+    {
+      "op": "store",
+      "source": 1,
+      "offset": 32,
+      "base": 0
+    },
+    {
+      "op": "load_const",
+      "value": 3072,
+      "destination": 0
+    },
+    {
+      "op": "neg",
+      "source_base": 0,
+      "destination_base": 0
+    },
+    {
+      "op": "load_const",
+      "value": 3080,
+      "destination": 0
+    },
+    {
+      "op": "neg",
+      "source_base": 0,
+      "destination_base": 0
+    },
+    {
+      "op": "load_const",
+      "value": 3088,
+      "destination": 0
+    },
+    {
+      "op": "neg",
+      "source_base": 0,
+      "destination_base": 0
+    },
+    {
+      "op": "load_const",
+      "value": 3096,
+      "destination": 0
+    },
+    {
+      "op": "neg",
+      "source_base": 0,
+      "destination_base": 0
+    },
+    {
+      "op": "load_const",
+      "value": 3104,
+      "destination": 0
+    },
+    {
+      "op": "neg",
+      "source_base": 0,
+      "destination_base": 0
+    }
+  ]
+}
