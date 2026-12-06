@@ -1,0 +1,26 @@
+{
+  "instructions": [
+    {
+      "op": "load_const",
+      "value": 596,
+      "destination": 16
+    },
+    {
+      "op": "load",
+      "base": 11,
+      "destination": 6,
+      "offset": 394
+    },
+    {
+      "op": "store",
+      "source": 11,
+      "offset": 496,
+      "base": 58
+    },
+    {
+      "op": "neg",
+      "source_base": 12,
+      "destination_base": 52
+    }
+  ]
+}
